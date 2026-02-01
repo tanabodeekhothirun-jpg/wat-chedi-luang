@@ -1,0 +1,101 @@
+body {
+    font-family: "Sarabun", sans-serif;
+    background: #f2efe6;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+/* แผนที่ */
+.map-container {
+    position: relative;
+    width: 900px;
+    max-width: 95%;
+    margin: auto;
+}
+
+.map-image {
+    width: 100%;
+    border-radius: 18px;
+}
+
+/* ปุ่มไอคอน */
+.pin {
+    position: absolute;
+    width: 46px;
+    height: 46px;
+    cursor: pointer;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    transform: translate(-50%, -50%);
+    transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+/* โฮเวอร์ */
+.pin:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+    filter: drop-shadow(0 0 10px rgba(255, 200, 80, 0.9));
+    z-index: 10;
+}
+
+/* Tooltip ชื่อ */
+.pin::after {
+    content: attr(data-name);
+    position: absolute;
+    bottom: 115%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(60, 40, 10, 0.9);
+    color: white;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+}
+
+.pin:hover::after {
+    opacity: 1;
+}
+
+/* ไอคอนแต่ละแบบ */
+.icon-chedi {
+    width: 58px;
+    height: 58px;
+    background-image: url("images/chedi.png");
+}
+
+.icon-viharn {
+    background-image: url("images/viharn.png");
+}
+
+.icon-buddha {
+    background-image: url("images/buddha.png");
+}
+
+.icon-pillar {
+    background-image: url("images/pillar.png");
+}
+
+.icon-gate {
+    background-image: url("images/gate.png");
+}
+
+/* กล่องข้อมูล */
+.info-box {
+    margin: 25px auto;
+    width: 70%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}

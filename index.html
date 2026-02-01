@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>แผนผังวัดเจดีย์หลวง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">แผนผังวัดเจดีย์หลวงวรวิหาร</h1>
+
+<div class="map-container">
+
+    <!-- รูปแผนผัง -->
+    <img src="wat.png" class="map-image">
+
+    <!-- จุดคลิก (ไอคอน) -->
+    <div class="pin icon-chedi" data-name="เจดีย์หลวง"
+         style="top:40%; left:48%;" onclick="showInfo('chedi')"></div>
+
+    <div class="pin icon-viharn" data-name="วิหาร"
+         style="top:63%; left:70%;" onclick="showInfo('viharn')"></div>
+
+    <div class="pin icon-buddha" data-name="หอพระอิน"
+         style="top:85%; left:50%;" onclick="showInfo('main')"></div>
+
+    <div class="pin icon-pillar" data-name="เสาหลักเมือง"
+         style="top:80%; left:38%;" onclick="showInfo('city')"></div>
+
+    <div class="pin icon-gate" data-name="ประตูวัด"
+         style="top:85%; left:8%;" onclick="showInfo('gate')"></div>
+         
+          <div class="pin icon-chedi" data-name="พระประธาน"
+     style="top:85%; left:75%;" onclick="showInfo('main')"></div>
+
+<div class="pin icon-chedi" data-name="ท้าวเหนือ"
+     style="top:65%; left:25%;" onclick="showInfo('north')"></div>
+
+<div class="pin icon-chedi" data-name="ท้าวใต้"
+     style="top:70%; left:45%;" onclick="showInfo('south')"></div>
+
+<div class="pin icon-chedi" data-name="ระฆัง"
+     style="top:8%; left:55%;" onclick="showInfo('bell')"></div>
+
+<div class="pin icon-chedi" data-name="อาจารย์มั่น"
+     style="top:15%; left:62%;" onclick="showInfo('mun')"></div>
+
+<div class="pin icon-chedi" data-name="บูรพาจารย์"
+     style="top:22%; left:72%;" onclick="showInfo('teacher')"></div>
+
+<div class="pin icon-chedi" data-name="หลวงพ่อปรารถนา"
+     style="top:30%; left:78%;" onclick="showInfo('wish')"></div>
+
+<div class="pin icon-chedi" data-name="พระนอน"
+     style="top:40%; left:85%;" onclick="showInfo('sleep')"></div>
+
+
+
+</div>
+
+<!-- กล่องข้อมูล -->
+<div class="info-box">
+    <h2 id="infoTitle">คลิกไอคอนบนแผนผัง</h2>
+    <p id="infoText">ข้อมูลสถานที่จะปรากฏตรงนี้</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
